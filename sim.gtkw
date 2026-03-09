@@ -1,0 +1,70 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Sun Mar  8 23:05:37 2026
+[*]
+[dumpfile] "/mnt/c/Users/ferna/OneDrive/Documentos/Projetos/fpga-test/sim.vcd"
+[dumpfile_mtime] "Sun Mar  8 23:05:08 2026"
+[dumpfile_size] 4617919
+[savefile] "/mnt/c/Users/ferna/OneDrive/Documentos/Projetos/fpga-test/sim.gtkw"
+[timestart] 297800
+[size] 1908 999
+[pos] -1 -1
+*-17.000000 100000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb.
+[treeopen] tb.hdmi_driver_inst.
+[sst_width] 397
+[signals_width] 239
+[sst_expanded] 1
+[sst_vpaned_height] 292
+@28
+tb.clk_125_875
+tb.clk_25_175
+tb.rst_n
+@200
+-pROM
+@22
+tb.hdmi_driver_inst.pROM_inst.ad[13:0]
+tb.hdmi_driver_inst.pROM_inst.dout[23:0]
+@28
+tb.hdmi_driver_inst.pROM_inst.oce
+tb.hdmi_driver_inst.pROM_inst.ce
+tb.hdmi_driver_inst.pROM_inst.reset
+@200
+-DVI_TX
+@28
+tb.hdmi_driver_inst.DIV_TX_inst.I_rgb_clk
+tb.hdmi_driver_inst.DIV_TX_inst.I_serial_clk
+tb.hdmi_driver_inst.DIV_TX_inst.I_rst_n
+tb.hdmi_driver_inst.DIV_TX_inst.I_rgb_de
+tb.hdmi_driver_inst.DIV_TX_inst.I_rgb_hs
+tb.hdmi_driver_inst.DIV_TX_inst.I_rgb_vs
+@22
+tb.hdmi_driver_inst.DIV_TX_inst.I_rgb_b[7:0]
+tb.hdmi_driver_inst.DIV_TX_inst.I_rgb_g[7:0]
+tb.hdmi_driver_inst.DIV_TX_inst.I_rgb_r[7:0]
+@200
+-Interface
+@28
+tb.tmds_clk_n
+tb.tmds_clk_p
+tb.tmds_data_n[2:0]
+tb.tmds_data_p[2:0]
+@200
+-DVI_RX
+@28
+tb.DVI_RX_inst.O_rgb_de
+tb.DVI_RX_inst.O_rgb_hs
+tb.DVI_RX_inst.O_rgb_vs
+@22
+tb.DVI_RX_inst.O_rgb_r[7:0]
+tb.DVI_RX_inst.O_rgb_g[7:0]
+tb.DVI_RX_inst.O_rgb_b[7:0]
+@28
+tb.DVI_RX_inst.O_pll_lock
+@22
+tb.DVI_RX_inst.O_pll_phase[3:0]
+@28
+tb.DVI_RX_inst.O_pll_phase_lock
+tb.DVI_RX_inst.O_rgb_clk
+[pattern_trace] 1
+[pattern_trace] 0

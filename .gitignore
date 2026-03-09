@@ -1,0 +1,15 @@
+# Icarus output files
+*.out
+*.vcd
+
+# Gowin files
+fpga-test.gprj.user
+impl/
+
+src/dvi_rx/
+src/dvi_tx/
+src/gowin_prom/
+src/vendor/
+
+# ROM files
+*.mi
